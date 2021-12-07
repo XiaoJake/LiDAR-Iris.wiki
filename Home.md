@@ -1,0 +1,7 @@
+https://mp.weixin.qq.com/s?__biz=MzI2Nzg4NjA5OQ==&mid=2247505786&idx=2&sn=ed51f342ae9e88e4dc472bd2a3612905&chksm=eafa9c06dd8d1510b39e785d032321ce6f87e6cfb1f4f29856105db967ce3a48679e86af4454&mpshare=1&scene=1&srcid=1206Nf1Q6bWWC6v8TjGYXxaD&sharer_sharetime=1638762601137&sharer_shareid=040ce859203a3ad6dcf8281210787564&version=3.1.20.6008&platform=win#rd
+
+Motivation：目前激光的全局或者局部描述子的描述能力和不变性能里仍然有所欠缺，虽然Scan-Context的提出，很大程度上缓解了这个问题，但是Scan-Context本身仍然有一些缺陷，一是它只利用了最大的高度，丢失了很多点云信息，二是Scan-Context不具有旋转不变性，需要进行暴力匹配，三是Scan-Context缺少特征提取步骤。IRIS一一解决了上述缺陷。
+Contribution：
+提出了一个LiDAR点云的全局描述符LiDAR Iris，将一个地方总结为在LiDAR-Iris图像表示上进行几次Gabor过滤和阈值操作后获得的二进制签名图像, 充分利用了点云的大部分信息。
+该全局描述符具有旋转不变性，避免了暴力搜索，节约了计算资源。
+与现有的LIDAR全局描述符相比，该描述符的性能达到了SOTA。
